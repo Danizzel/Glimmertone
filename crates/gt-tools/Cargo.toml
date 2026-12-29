@@ -1,0 +1,20 @@
+[package]
+name = "gt-tools"
+description = "Testplayer, Bilder und Clips ohne Fenster"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+png.workspace = true
+gt-analysis.workspace = true
+gt-app.workspace = true
+gt-core.workspace = true
+gt-audio.workspace = true
+gt-signals.workspace = true
+
+[lints]
+workspace = true

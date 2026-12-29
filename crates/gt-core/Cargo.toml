@@ -1,0 +1,15 @@
+[package]
+name = "gt-core"
+description = "FeatureFrame und Konstanten, einzige Definition im ganzen Projekt"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+
+[lints]
+workspace = true
